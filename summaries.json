@@ -1,0 +1,49 @@
+{
+  "summaries": [
+    {
+      "id": "react-basics",
+      "title": "React Basics",
+      "content": "<h1>React Fundamentals</h1>\n<p>React is a JavaScript library for building user interfaces. It allows developers to create interactive and dynamic web applications with ease.</p>\n\n<h2>Core Concepts</h2>\n<p>React is built around several key concepts that make it powerful and flexible for modern web development.</p>\n\n<h3>Components</h3>\n<p>Components are the building blocks of React applications. They are reusable pieces of UI that can be composed together to create complex interfaces.</p>\n\n<h3>Props</h3>\n<p>Props (properties) are how data flows from parent components to child components. They are read-only and help make components reusable.</p>\n\n<h2>Getting Started</h2>\n<p>To get started with React, you can use Create React App or set up your own build process with tools like Vite.</p>",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "updatedAt": "2024-01-15T10:30:00Z",
+      "tags": ["react", "javascript", "frontend"]
+    },
+    {
+      "id": "javascript-es6",
+      "title": "JavaScript ES6+",
+      "content": "<h1>Modern JavaScript Features</h1>\n<p>ES6 (ECMAScript 2015) and later versions introduced many powerful features that make JavaScript more expressive and easier to work with.</p>\n\n<h2>Arrow Functions</h2>\n<p>Arrow functions provide a more concise way to write function expressions and automatically bind the 'this' context.</p>\n\n<h2>Template Literals</h2>\n<p>Template literals allow you to embed expressions inside string literals using backticks and ${} syntax.</p>\n\n<h3>Destructuring</h3>\n<p>Destructuring assignment allows you to extract values from arrays or properties from objects into distinct variables.</p>\n\n<h2>Promises and Async/Await</h2>\n<p>Modern asynchronous programming patterns that make it easier to work with asynchronous operations and avoid callback hell.</p>",
+      "createdAt": "2024-01-14T09:15:00Z",
+      "updatedAt": "2024-01-14T09:15:00Z",
+      "tags": ["javascript", "es6", "programming"]
+    },
+    {
+      "id": "css-flexbox",
+      "title": "CSS Flexbox",
+      "content": "<h1>CSS Flexbox Layout</h1>\n<p>Flexbox is a powerful CSS layout method that makes it easy to design flexible and responsive layout structures.</p>\n\n<h2>Flex Container Properties</h2>\n<p>The flex container is the parent element that has display: flex applied to it. It controls how flex items are laid out.</p>\n\n<h3>justify-content</h3>\n<p>Controls the alignment of flex items along the main axis (horizontal by default).</p>\n\n<h3>align-items</h3>\n<p>Controls the alignment of flex items along the cross axis (vertical by default).</p>\n\n<h2>Flex Item Properties</h2>\n<p>Flex items are the children of a flex container and can be controlled individually.</p>\n\n<h3>flex-grow</h3>\n<p>Defines how much a flex item should grow relative to other flex items.</p>",
+      "createdAt": "2024-01-13T14:45:00Z",
+      "updatedAt": "2024-01-13T14:45:00Z",
+      "tags": ["css", "flexbox", "layout"]
+    },
+    {
+      "id": "typescript-basics",
+      "title": "TypeScript Fundamentals",
+      "content": "<h1>TypeScript Overview</h1>\n<p>TypeScript is a superset of JavaScript that adds static type definitions. It helps catch errors early and makes code more maintainable.</p>\n\n<h2>Basic Types</h2>\n<p>TypeScript provides several basic types including string, number, boolean, array, and object types.</p>\n\n<h3>Interfaces</h3>\n<p>Interfaces define the shape of objects and provide a way to name and parameterize object types.</p>\n\n<h3>Type Aliases</h3>\n<p>Type aliases create a new name for a type, making complex types more readable and reusable.</p>\n\n<h2>Generics</h2>\n<p>Generics provide a way to create reusable components that work with multiple types while maintaining type safety.</p>",
+      "createdAt": "2024-01-12T11:20:00Z",
+      "updatedAt": "2024-01-12T11:20:00Z",
+      "tags": ["typescript", "javascript", "types"]
+    },
+    {
+      "id": "node-express",
+      "title": "Node.js & Express",
+      "content": "<h1>Node.js and Express Framework</h1>\n<p>Node.js is a JavaScript runtime built on Chrome's V8 engine. Express is a minimal web framework for Node.js applications.</p>\n\n<h2>Setting Up Express</h2>\n<p>Express provides a robust set of features for building web and mobile applications, including routing, middleware, and templating.</p>\n\n<h3>Routing</h3>\n<p>Express routing refers to how an application responds to client requests for specific endpoints.</p>\n\n<h3>Middleware</h3>\n<p>Middleware functions are functions that execute during the request-response cycle and can modify request and response objects.</p>\n\n<h2>RESTful APIs</h2>\n<p>Express makes it easy to create RESTful APIs that follow standard HTTP methods and conventions.</p>",
+      "createdAt": "2024-01-11T16:00:00Z",
+      "updatedAt": "2024-01-11T16:00:00Z",
+      "tags": ["nodejs", "express", "backend", "api"]
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "totalSummaries": 5,
+    "lastUpdated": "2024-01-15T10:30:00Z"
+  }
+}

@@ -1,0 +1,41 @@
+<svg width="800" height="200" viewBox="0 0 800 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Flower Logo -->
+  <g transform="translate(100, 100)">
+    <!-- Outer petals -->
+    <ellipse cx="0" cy="-35" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none"/>
+    <ellipse cx="30" cy="-17" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none" transform="rotate(60)"/>
+    <ellipse cx="30" cy="17" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none" transform="rotate(120)"/>
+    <ellipse cx="0" cy="35" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none" transform="rotate(180)"/>
+    <ellipse cx="-30" cy="17" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none" transform="rotate(240)"/>
+    <ellipse cx="-30" cy="-17" rx="18" ry="25" stroke="#0066FF" stroke-width="3" fill="none" transform="rotate(300)"/>
+    
+    <!-- Inner petals -->
+    <ellipse cx="0" cy="-20" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none"/>
+    <ellipse cx="17" cy="-10" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none" transform="rotate(60)"/>
+    <ellipse cx="17" cy="10" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none" transform="rotate(120)"/>
+    <ellipse cx="0" cy="20" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none" transform="rotate(180)"/>
+    <ellipse cx="-17" cy="10" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none" transform="rotate(240)"/>
+    <ellipse cx="-17" cy="-10" rx="12" ry="18" stroke="#00AAFF" stroke-width="2.5" fill="none" transform="rotate(300)"/>
+    
+    <!-- Center circle -->
+    <circle cx="0" cy="0" r="15" stroke="#00CCFF" stroke-width="2.5" fill="none"/>
+    
+    <!-- Connection nodes -->
+    <circle cx="0" cy="-35" r="3.5" fill="#0066FF"/>
+    <circle cx="30" cy="-17" r="3.5" fill="#0066FF"/>
+    <circle cx="30" cy="17" r="3.5" fill="#0066FF"/>
+    <circle cx="0" cy="35" r="3.5" fill="#0066FF"/>
+    <circle cx="-30" cy="17" r="3.5" fill="#0066FF"/>
+    <circle cx="-30" cy="-17" r="3.5" fill="#0066FF"/>
+    
+    <circle cx="0" cy="-20" r="3" fill="#00AAFF"/>
+    <circle cx="17" cy="-10" r="3" fill="#00AAFF"/>
+    <circle cx="17" cy="10" r="3" fill="#00AAFF"/>
+    <circle cx="0" cy="20" r="3" fill="#00AAFF"/>
+    <circle cx="-17" cy="10" r="3" fill="#00AAFF"/>
+    <circle cx="-17" cy="-10" r="3" fill="#00AAFF"/>
+  </g>
+  
+  <!-- Flowna Text -->
+  <text x="230" y="125" font-family="Arial, sans-serif" font-size="72" font-weight="400" fill="#000000">Flowna</text>
+</svg>

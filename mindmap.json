@@ -1,0 +1,199 @@
+[
+  {
+    "id": "1",
+    "title": "Object-Oriented Programming (OOP) 🧠",
+    "description": "Comprehensive guide to OOP concepts and principles",
+    "category": "Programming",
+    "createdAt": "2025-10-20T10:00:00Z",
+    "updatedAt": "2025-10-22T15:30:00Z",
+    "tags": ["programming", "oop", "concepts", "software-development"],
+    "data": {
+      "name": "Object-Oriented Programming (OOP) Concepts 🧠",
+      "children": [
+        {
+          "name": "📦 Encapsulation (A Self-Contained Unit)",
+          "children": [
+            { "name": "Each object bundles its data and methods together" },
+            { "name": "Data hiding and access control through visibility modifiers" },
+            { "name": "Promotes modularity and code organization" }
+          ]
+        },
+        {
+          "name": "🙈 Abstraction (The Simple View)",
+          "children": [
+            { "name": "Hiding complex implementation details" },
+            { "name": "Exposing only essential features to users" },
+            { "name": "Achieved through abstract classes and interfaces" }
+          ]
+        },
+        {
+          "name": "🌳 Inheritance (The Family Tree)",
+          "children": [
+            { "name": "Code reusability through parent-child relationships" },
+            { "name": "Child classes inherit properties and methods" },
+            { "name": "Supports method overriding and polymorphism" }
+          ]
+        },
+        {
+          "name": "🎭 Polymorphism (Many Forms)",
+          "children": [
+            { "name": "One interface, multiple implementations" },
+            { "name": "Method overloading and overriding" },
+            { "name": "Runtime and compile-time polymorphism" }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "2",
+    "title": "React Ecosystem 🚀",
+    "description": "Complete overview of React development tools and libraries",
+    "category": "Frontend",
+    "createdAt": "2025-10-18T14:20:00Z",
+    "updatedAt": "2025-10-24T09:15:00Z",
+    "isPublic": false,
+    "tags": ["react", "frontend", "javascript", "ecosystem"],
+    "data": {
+      "name": "React Ecosystem 🚀",
+      "children": [
+        {
+          "name": "🧰 Core Libraries",
+          "children": [
+            { "name": "React - UI Library" },
+            { "name": "React DOM - Browser Renderer" },
+            { "name": "React Native - Mobile Development" }
+          ]
+        },
+        {
+          "name": "⚡ State Management",
+          "children": [
+            { "name": "Redux - Predictable State Container" },
+            { "name": "Zustand - Lightweight State Management" },
+            { "name": "Recoil - Experimental State Library" },
+            { "name": "Context API - Built-in State Sharing" }
+          ]
+        },
+        {
+          "name": "🛣️ Routing",
+          "children": [
+            { "name": "React Router - Declarative Routing" },
+            { "name": "Next.js Router - File-based Routing" },
+            { "name": "Reach Router - Deprecated but Influential" }
+          ]
+        },
+        {
+          "name": "🎨 Styling",
+          "children": [
+            { "name": "Styled Components - CSS-in-JS" },
+            { "name": "Emotion - Performant CSS-in-JS" },
+            { "name": "Tailwind CSS - Utility-first Framework" },
+            { "name": "Material-UI - React Components" }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "3",
+    "title": "Machine Learning Pipeline 🤖",
+    "description": "End-to-end machine learning workflow and techniques",
+    "category": "AI/ML",
+    "createdAt": "2025-10-15T11:45:00Z",
+    "updatedAt": "2025-10-23T16:20:00Z",
+    "isPublic": true,
+    "tags": ["machine-learning", "ai", "data-science", "pipeline"],
+    "data": {
+      "name": "Machine Learning Pipeline 🤖",
+      "children": [
+        {
+          "name": "📊 Data Collection",
+          "children": [
+            { "name": "Web Scraping and APIs" },
+            { "name": "Database Queries" },
+            { "name": "Sensor Data and IoT" },
+            { "name": "Public Datasets" }
+          ]
+        },
+        {
+          "name": "🧹 Data Preprocessing",
+          "children": [
+            { "name": "Data Cleaning and Validation" },
+            { "name": "Feature Engineering" },
+            { "name": "Normalization and Scaling" },
+            { "name": "Handling Missing Values" }
+          ]
+        },
+        {
+          "name": "🧠 Model Training",
+          "children": [
+            { "name": "Algorithm Selection" },
+            { "name": "Hyperparameter Tuning" },
+            { "name": "Cross-validation" },
+            { "name": "Performance Metrics" }
+          ]
+        },
+        {
+          "name": "🚀 Deployment",
+          "children": [
+            { "name": "Model Serialization" },
+            { "name": "API Development" },
+            { "name": "Monitoring and Logging" },
+            { "name": "A/B Testing" }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "4",
+    "title": "Cybersecurity Fundamentals 🔐",
+    "description": "Essential cybersecurity concepts and best practices",
+    "category": "Security",
+    "createdAt": "2025-10-12T08:30:00Z",
+    "updatedAt": "2025-10-21T13:45:00Z",
+    "isPublic": true,
+    "tags": ["cybersecurity", "security", "encryption", "privacy"],
+    "data": {
+      "name": "Cybersecurity Fundamentals 🔐",
+      "children": [
+        {
+          "name": "🔑 Authentication & Authorization",
+          "children": [
+            { "name": "Multi-Factor Authentication (MFA)" },
+            { "name": "Single Sign-On (SSO)" },
+            { "name": "Role-Based Access Control (RBAC)" },
+            { "name": "OAuth and JWT Tokens" }
+          ]
+        },
+        {
+          "name": "🔒 Encryption",
+          "children": [
+            { "name": "Symmetric vs Asymmetric Encryption" },
+            { "name": "AES and RSA Algorithms" },
+            { "name": "Hash Functions (SHA, MD5)" },
+            { "name": "Digital Signatures" }
+          ]
+        },
+        {
+          "name": "🛡️ Network Security",
+          "children": [
+            { "name": "Firewalls and IDS/IPS" },
+            { "name": "VPN and Secure Tunneling" },
+            { "name": "SSL/TLS Certificates" },
+            { "name": "Network Monitoring" }
+          ]
+        },
+        {
+          "name": "⚠️ Threat Detection",
+          "children": [
+            { "name": "Malware Analysis" },
+            { "name": "Phishing Detection" },
+            { "name": "SIEM Systems" },
+            { "name": "Incident Response" }
+          ]
+        }
+      ]
+    }
+  }
+]

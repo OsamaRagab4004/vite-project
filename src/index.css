@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+/* Custom styles for the editor */
+.ProseMirror {
+  outline: none;
+  min-height: 200px;
+  text-align: left;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.75;
+
+/* Bubble menu styles */
+.bubble-menu {
+  z-index: 1000;
+  animation: bubbleIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes bubbleIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+  color: #1f2937;
+  max-width: 100%;
+  width: 100%;
+}
+
+.ProseMirror h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+  color: #111827;
+  letter-spacing: -0.025em;
+}
+
+.ProseMirror h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 1.75rem;
+  margin-bottom: 0.875rem;
+  text-align: left;
+  color: #1f2937;
+  letter-spacing: -0.015em;
+}
+
+.ProseMirror h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  text-align: left;
+  color: #374151;
+}
+
+.ProseMirror p {
+  font-size: 1.0625rem;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+  margin-top: 0;
+  text-align: left;
+  color: #374151;
+}
+
+.ProseMirror img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #9ca3af;
+  pointer-events: none;
+  float: left;
+  height: 0;
+  text-align: left;
+}
+
+/* Custom scrollbar styling for the command menu */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+
+/* Firefox scrollbar styling */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+/* Enhanced slide-up animation */
+@keyframes slideUpEnhanced {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.96);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slideUpEnhanced 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dark theme command menu styles */
+.command-menu-container {
+  background-color: #1f2937 !important;
+  border-color: #374151 !important;
+}
+
+.command-menu-item {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  padding: 12px 16px !important;
+  text-align: left !important;
+  border: none !important;
+  background: transparent !important;
+  transition: background-color 0.15s ease !important;
+}
+
+.command-menu-item.selected {
+  background-color: #374151 !important;
+}
+
+.command-menu-icon {
+  width: 16px !important;
+  height: 16px !important;
+  margin-right: 12px !important;
+  flex-shrink: 0 !important;
+  color: #9ca3af !important;
+}
+
+.command-menu-text {
+  flex: 1 !important;
+  min-width: 0 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: #f3f4f6 !important;
+}
+
+.command-menu-badge {
+  margin-left: 16px !important;
+}
+
+/* Enhanced dark theme shadows */
+.shadow-2xl {
+  box-shadow: 
+    0 25px 50px -12px rgba(0, 0, 0, 0.8),
+    0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+/* Command list styles */
+.items {
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* Block Controls Styles */
+.ProseMirror {
+  position: relative;
+}
+
+/* Enhanced block styles for better interaction */
+.ProseMirror > * {
+  position: relative;
+  margin: 8px 0;
+}
+
+/* Ensure proper spacing and layout */
+.editor-container {
+  position: relative;
+  overflow: visible;
+}
+
+/* Table of Contents Styles */
+.sticky {
+  position: -webkit-sticky;
+  position: sticky;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+/* Heading IDs for smooth scrolling */
+.ProseMirror h1[id],
+.ProseMirror h2[id],
+.ProseMirror h3[id] {
+  scroll-margin-top: 2rem;
+}
+
+/* YouTube Video Styles */
+.youtube-wrapper {
+  margin: 1.5rem 0;
+}
+
+.youtube-container {
+  width: 100%;
+}
+
+/* NodeView wrapper for YouTube */
+.ProseMirror .youtube-wrapper {
+  cursor: default;
+}
+
+.ProseMirror .youtube-wrapper:focus {
+  outline: none;
+}

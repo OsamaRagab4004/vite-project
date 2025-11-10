@@ -1,0 +1,150 @@
+[
+  {
+    "id": "task-1",
+    "name": "Brand Positioning and Messaging",
+    "nodes": [
+      {
+        "id": "milestone-1",
+        "type": "input",
+        "data": { 
+          "label": "Market Research & Competitor Analysis",
+          "status": "completed"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#4CAF50", "color": "white", "border": "2px solid #45a049", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-2",
+        "data": { 
+          "label": "Brand Value Proposition Development",
+          "status": "completed"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#4CAF50", "color": "white", "border": "2px solid #45a049", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-3",
+        "data": { 
+          "label": "Core Messaging Framework Creation",
+          "status": "in-progress"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#FF9800", "color": "white", "border": "2px solid #f57c00", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-4",
+        "type": "output",
+        "data": { 
+          "label": "Brand Guidelines Documentation",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      }
+    ],
+    "edges": [
+      { "id": "t1-e1", "source": "milestone-1", "target": "milestone-2", "label": "informs positioning" },
+      { "id": "t1-e2", "source": "milestone-2", "target": "milestone-3", "label": "defines messaging" },
+      { "id": "t1-e3", "source": "milestone-3", "target": "milestone-4", "label": "creates guidelines" }
+    ]
+  },
+  {
+    "id": "task-2",
+    "name": "Marketing Automation with AI Tools",
+    "nodes": [
+      {
+        "id": "milestone-5",
+        "type": "input",
+        "data": { 
+          "label": "AI Tool Evaluation & Selection",
+          "status": "completed"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#4CAF50", "color": "white", "border": "2px solid #45a049", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-6",
+        "data": { 
+          "label": "Email Automation Workflow Setup",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-7",
+        "data": { 
+          "label": "Social Media AI Integration",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-8",
+        "type": "output",
+        "data": { 
+          "label": "Chatbot Implementation",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      }
+    ],
+    "edges": [
+      { "id": "t2-e1", "source": "milestone-5", "target": "milestone-6", "label": "enables automation" },
+      { "id": "t2-e2", "source": "milestone-5", "target": "milestone-7", "label": "powers social AI" },
+      { "id": "t2-e3", "source": "milestone-6", "target": "milestone-8", "label": "integrates workflows" },
+      { "id": "t2-e4", "source": "milestone-7", "target": "milestone-8", "label": "connects channels" }
+    ]
+  },
+  {
+    "id": "task-3", 
+    "name": "AI-Powered Customer Segmentation and Insights",
+    "nodes": [
+      {
+        "id": "milestone-9",
+        "type": "input",
+        "data": { 
+          "label": "Customer Data Collection Strategy",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-10",
+        "data": { 
+          "label": "AI Segmentation Model Training",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-11",
+        "data": { 
+          "label": "Insights Dashboard Development",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      },
+      {
+        "id": "milestone-12",
+        "type": "output",
+        "data": { 
+          "label": "Performance Analytics Setup",
+          "status": "pending"
+        },
+        "position": { "x": 0, "y": 0 },
+        "style": { "background": "#2196F3", "color": "white", "border": "2px solid #1976d2", "borderRadius": "8px", "fontSize": "12px", "width": 220, "height": 80 }
+      }
+    ],
+    "edges": [
+      { "id": "t3-e1", "source": "milestone-9", "target": "milestone-10", "label": "provides training data" },
+      { "id": "t3-e2", "source": "milestone-10", "target": "milestone-11", "label": "feeds insights" },
+      { "id": "t3-e3", "source": "milestone-11", "target": "milestone-12", "label": "enables tracking" }
+    ]
+  }
+]

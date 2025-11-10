@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "title": "Design System Updates Phase 1",
+    "category": "Design",
+    "description": "Update component library and design tokens",
+    "startDate": "2025-10-25",
+    "endDate": "2025-10-28",
+    "progress": 0,
+    "color": "#3b82f6",
+    "priority": "high"
+  },
+  {
+    "id": "2",
+    "title": "Backend API Development",
+    "category": "Development",
+    "description": "Implement REST API endpoints",
+    "startDate": "2025-10-25",
+    "endDate": "2025-10-28",
+    "progress": 30,
+    "color": "#10b981",
+    "priority": "medium"
+  }
+]
